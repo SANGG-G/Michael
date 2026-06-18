@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Michael</title>
+  <link rel="icon" href="../img/movielogopesta.png" />
+  <link rel="stylesheet" href="stile.css" />
+</head>
+<body class="dark-bg">
+  <header class="site-header">
+    <div class="header-left">
+      <img src="../img/logohome.png" alt="Logo" class="site-logo" />
+    </div>
+    <div class="header-right">
+      <button class="btn-back">Regresar</button>
+    </div>
+  </header>
+  <!-- Sección de información del video (debajo del header, antes del reproductor) -->
+  <section class="movie-info">
+    <div class="info-inner">
+      <div class="poster">
+        <img src="../img/Michael.jpg" alt="Portada" class="poster-img" />
+      </div>
+      <div class="info-text">
+        <h1 class="movie-title">Michael</h1>
+        <div class="meta">
+          <span class="duration">2h 08min</span>
+          <span class="year">· 2026</span>
+        </div>
+        <p class="description">El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.</p>
+        <div class="genres">Música · Drama </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="player-main">
+    <div class="video-container">
+      <video controls controlsList="nodownload" preload="metadata" poster="../img/movielogopesta.png">
+        <source src="../video/michael.mp4" type="video/mp4">
+        Tu navegador no soporta la etiqueta de video.
+      </video>
+    </div>
+  </main>
+
+</body>
+</html>
